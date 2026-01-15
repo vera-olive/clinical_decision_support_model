@@ -1,0 +1,50 @@
+{
+  "Condition_01": {
+    "Symptom_001": "possible",
+    "Symptom_002": "",
+    "Symptom_003": "",
+    "Symptom_004": "",
+    "Symptom_005": "",
+    "Symptom_006": "likely",
+    "Symptom_007": "likely",
+    "Symptom_008": "likely",
+    "Symptom_009": "unlikely",
+    "Symptom_010": "likely"
+  },
+  "Condition_02": {
+    "Symptom_001": "unlikely",
+    "Symptom_002": "likely",
+    "Symptom_003": "possible",
+    "Symptom_004": "likely",
+    "Symptom_005": "possible",
+    "Symptom_006": "likely",
+    "Symptom_007": "likely",
+    "Symptom_008": "likely",
+    "Symptom_009": "unlikely",
+    "Symptom_010": "unlikely"
+  },
+  "Condition_03": {
+    "Symptom_001": "unlikely",
+    "Symptom_002": "",
+    "Symptom_003": "",
+    "Symptom_004": "likely",
+    "Symptom_005": "possible",
+    "Symptom_006": "likely",
+    "Symptom_007": "possible",
+    "Symptom_008": "likely",
+    "Symptom_009": "unlikely",
+    "Symptom_010": "likely"
+  },
+  "Condition_04": {
+    "Symptom_001": "likely",
+    "Symptom_002": "",
+    "Symptom_003": "unlikely",
+    "Symptom_004": "possible",
+    "Symptom_005": "possible",
+    "Symptom_006": "likely",
+    "Symptom_007": "",
+    "Symptom_008": "",
+    "Symptom_009": "likely",
+    "Symptom_010": "unlikely"
+  }
+}

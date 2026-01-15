@@ -1,0 +1,4 @@
+case_id,symptoms,expected_condition_ranking
+1,Symptom_001;Symptom_002;Symptom_007,Condition_02;Condition_01;Condition_04;Condition_03
+2,Symptom_004;Symptom_009,Condition_04;Condition_03;Condition_02;Condition_01
+3,Symptom_003;Symptom_005;Symptom_009,Condition_04;Condition_02;Condition_03;Condition_01
